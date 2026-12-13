@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "crysology.ddns.net",
+    "ip": "crysology-smp.mcsh.gg",
     "port": 25565,
     "version": "26.3"
   },
